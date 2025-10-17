@@ -1,0 +1,16 @@
+streamlit
+pandas
+numpy
+scikit-learn
+altair
+plotly
+SpeechRecognition
+pyaudio
+transformers
+torch
+nltk
+spacy
+textblob
+scikit-learn
+reportlab
+Pillow
